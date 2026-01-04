@@ -11,6 +11,7 @@ app.get('/',(req,res)=>{
     res.sendFile(path.join(__dirname,'views','index.html'));
 });
 
+// Creating a port for the server communications
 app.listen(3000,()=>{
     console.log("server is active and listening");
 });
