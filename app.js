@@ -6,6 +6,7 @@ const app = express();
 // A middleware to handle the static files which are in a public folder
 app.use(express.static(path.join(__dirname,'public')));
 
+// creating a route to display the file
 app.get('/',(req,res)=>{
     res.sendFile(path.join(__dirname,'views','index.html'));
 });
