@@ -13,5 +13,5 @@ app.get('/',(req,res)=>{
 
 // Creating a port for the server communications
 app.listen(3000,()=>{
-    console.log("server is active and listening");
+    console.log("server is active and listening at localhost");
 });
